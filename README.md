@@ -71,7 +71,6 @@ flowchart TD
 PolicyLens/
 │
 ├── app.py
-├── main.py
 ├── policy_compare.py
 ├── evaluate.py
 ├── test_cases.txt
