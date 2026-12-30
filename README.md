@@ -156,6 +156,22 @@ This result applies only to the 20 manually designed test cases and does not rep
 - Expand evaluation with more diverse real-world policy documents.
 - Improve comparison accuracy through additional testing.
 
+## Application Screenshots
+
+![PolicyLens Screenshot 81](Screenshot%20%2881%29.png)
+
+![PolicyLens Screenshot 82](Screenshot%20%2882%29.png)
+
+![PolicyLens Screenshot 83](Screenshot%20%2883%29.png)
+
+![PolicyLens Screenshot 84](Screenshot%20%2884%29.png)
+
+![PolicyLens Screenshot 85](Screenshot%20%2885%29.png)
+
+![PolicyLens Screenshot 86](Screenshot%20%2886%29.png)
+
+![PolicyLens Screenshot 87](Screenshot%20%2887%29.png)
+
 ## Acknowledgement
 
 AI tools, including ChatGPT and Google Gemini, were used to support learning, debugging, prompt development, and testing during this project. The implementation and results were reviewed and tested during development.
