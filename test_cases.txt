@@ -1,0 +1,49 @@
+TEST CASE 1: Identical Rules
+Company A: Full-time employees receive 12 paid leaves per year.
+Company B: Full-time employees receive 12 paid leaves per year.
+Expected Result: No Conflict
+
+TEST CASE 2: Different Leave Amounts
+Company A: Full-time employees receive 12 paid leaves per year.
+Company B: Full-time employees receive 18 paid leaves per year.
+Expected Result: Conflict
+
+TEST CASE 3: Same Meaning, Different Wording
+Company A: Employees can work from home on Fridays.
+Company B: Remote work is allowed every Friday.
+Expected Result: No Conflict
+
+TEST CASE 4: Opposite Work Rules
+Company A: Employees can work from home on Fridays.
+Company B: Employees cannot work from home on Fridays.
+Expected Result: Conflict
+
+TEST CASE 5: Approval Exception
+Company A: Employees can work from home on Fridays.
+Company B: Employees can work from home on Fridays only with manager approval.
+Expected Result: Partial Conflict
+
+TEST CASE 6: Different Review Months
+Company A: Annual salary review takes place in January.
+Company B: Annual salary review takes place in March.
+Expected Result: Conflict
+
+TEST CASE 7: Different Employee Groups
+Company A: Full-time employees receive 12 paid leaves per year.
+Company B: Interns receive 5 paid leaves per year.
+Expected Result: No Conflict
+
+TEST CASE 8: Same Leave Policy, Different Wording
+Company A: Interns receive 5 paid leaves annually.
+Company B: Interns are entitled to five paid leave days each year.
+Expected Result: No Conflict
+
+TEST CASE 9: Different Approval Requirements
+Company A: Employees must submit leave requests to their manager.
+Company B: Employees can submit leave requests directly to HR.
+Expected Result: Conflict
+
+TEST CASE 10: Missing Policy
+Company A: Employees can work from home on Fridays.
+Company B: No work-from-home rule is mentioned.
+Expected Result: Not Enough Information
