@@ -1,49 +1,102 @@
-TEST CASE 1: Identical Rules
+POLICYLENS - TEST CASES
+======================
+
+1. Identical Rules
 Company A: Full-time employees receive 12 paid leaves per year.
 Company B: Full-time employees receive 12 paid leaves per year.
-Expected Result: No Conflict
+Expected: No Conflict
 
-TEST CASE 2: Different Leave Amounts
+2. Different Leave Amounts
 Company A: Full-time employees receive 12 paid leaves per year.
 Company B: Full-time employees receive 18 paid leaves per year.
-Expected Result: Conflict
+Expected: Conflict
 
-TEST CASE 3: Same Meaning, Different Wording
+3. Same Meaning, Different Wording
 Company A: Employees can work from home on Fridays.
 Company B: Remote work is allowed every Friday.
-Expected Result: No Conflict
+Expected: No Conflict
 
-TEST CASE 4: Opposite Work Rules
+4. Opposite Work Rules
 Company A: Employees can work from home on Fridays.
 Company B: Employees cannot work from home on Fridays.
-Expected Result: Conflict
+Expected: Conflict
 
-TEST CASE 5: Approval Exception
+5. Approval Exception
 Company A: Employees can work from home on Fridays.
 Company B: Employees can work from home on Fridays only with manager approval.
-Expected Result: Partial Conflict
+Expected: Partial Conflict
 
-TEST CASE 6: Different Review Months
+6. Different Review Months
 Company A: Annual salary review takes place in January.
 Company B: Annual salary review takes place in March.
-Expected Result: Conflict
+Expected: Conflict
 
-TEST CASE 7: Different Employee Groups
+7. Different Employee Groups
 Company A: Full-time employees receive 12 paid leaves per year.
 Company B: Interns receive 5 paid leaves per year.
-Expected Result: No Conflict
+Expected: No Conflict
 
-TEST CASE 8: Same Leave Policy, Different Wording
+8. Same Leave Policy, Different Wording
 Company A: Interns receive 5 paid leaves annually.
 Company B: Interns are entitled to five paid leave days each year.
-Expected Result: No Conflict
+Expected: No Conflict
 
-TEST CASE 9: Different Approval Requirements
+9. Different Approval Requirements
 Company A: Employees must submit leave requests to their manager.
 Company B: Employees can submit leave requests directly to HR.
-Expected Result: Conflict
+Expected: Conflict
 
-TEST CASE 10: Missing Policy
+10. Missing Policy
 Company A: Employees can work from home on Fridays.
 Company B: No work-from-home rule is mentioned.
-Expected Result: Not Enough Information
+Expected: Not Enough Information
+
+11. Different Sick Leave Amounts
+Company A: Employees receive 10 sick leaves annually.
+Company B: Employees receive 15 sick leaves annually.
+Expected: Conflict
+
+12. Same Work Location Rule
+Company A: Employees must work from the office on Mondays.
+Company B: Monday is a mandatory office working day.
+Expected: No Conflict
+
+13. Different Probation Periods
+Company A: New employees have a 3-month probation period.
+Company B: New employees have a 6-month probation period.
+Expected: Conflict
+
+14. Different Bonus Rules
+Company A: Employees receive an annual performance bonus.
+Company B: Employees do not receive an annual performance bonus.
+Expected: Conflict
+
+15. Conditional Bonus
+Company A: Employees receive an annual performance bonus.
+Company B: Employees receive an annual performance bonus only if company targets are met.
+Expected: Partial Conflict
+
+16. Different Maternity Leave
+Company A: Employees receive 20 weeks of maternity leave.
+Company B: Employees receive 26 weeks of maternity leave.
+Expected: Conflict
+
+17. Same Salary Payment Date
+Company A: Salaries are paid on the last working day of each month.
+Company B: Monthly salaries are transferred on the final working day.
+Expected: No Conflict
+
+18. Different Notice Periods
+Company A: Employees must serve a 30-day notice period.
+Company B: Employees must serve a 60-day notice period.
+Expected: Conflict
+
+19. Different Training Rules
+Company A: All new employees must complete onboarding training.
+Company B: Only managers must complete onboarding training.
+Expected: Conflict
+
+20. Missing Salary Information
+Company A: Employees receive a salary review every January.
+Company B: No salary review information is provided.
+Expected: Not Enough Information
